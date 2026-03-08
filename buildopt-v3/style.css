@@ -1,0 +1,52 @@
+/* ── Buton ───────────────────────────────── */
+div.stButton > button {
+  border-radius: 14px !important;
+  padding: 0.85rem 1rem !important;
+  font-weight: 700 !important;
+  border: 1px solid rgba(0,0,0,0.10) !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07) !important;
+}
+
+/* ── Kart ────────────────────────────────── */
+.bo-card {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.07);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+  margin-bottom: 12px;
+}
+
+.bo-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  color: #1E3A5F;
+}
+
+.bo-metrics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.bo-row .label {
+  font-size: 0.85rem;
+  opacity: 0.65;
+  margin-bottom: 2px;
+}
+
+.bo-row .value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #111827;
+}
+
+/* ── Sekme ────────────────────────────────── */
+button[data-baseweb="tab"] {
+  font-weight: 600 !important;
+}
